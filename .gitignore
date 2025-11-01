@@ -1,0 +1,11 @@
+lost+found/
+__pycache__/
+*.log
+*.zip
+*.csv
+*.h5
+*.ckpt
+.ipynb_checkpoints/
+logs/
+.DS_Store
+

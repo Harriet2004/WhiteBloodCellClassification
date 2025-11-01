@@ -1,0 +1,1 @@
+{"lab_vocab": ["Lymphocyte", "Monocyte", "Basophil", "Neutrophil", "Eosinophil"], "cell_vocab": ["round", "irregular"], "nuc_vocab": ["unsegmented-round", "unsegmented-indented", "irregular", "segmented-multilobed", "unsegmented-band", "segmented-bilobed"], "cyt_vocab": ["no", "yes"]}
